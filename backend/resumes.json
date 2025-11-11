@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Avery Carter",
+    "summary": "Registered Nurse with compact-state license transitioning into telehealth-first roles while balancing PCS cycles.",
+    "skills": [
+      "Nursing",
+      "Telehealth",
+      "Care Coordination",
+      "Patient Education",
+      "Epic EMR",
+      "Quality Improvement"
+    ],
+    "experience": [
+      {
+        "role": "Registered Nurse",
+        "organization": "Baptist Health",
+        "bullets": [
+          "Led remote triage for 70+ patients per week, coordinating follow-up care across 3 clinics."
+        ]
+      },
+      {
+        "role": "Telehealth Nurse",
+        "organization": "MissionCare",
+        "bullets": [
+          "Piloted video visits and coached peers on bedside manner in virtual care."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "BSN",
+        "school": "University of Texas at Arlington"
+      }
+    ],
+    "certifications": ["Compact RN License", "ACLS"]
+  },
+  {
+    "name": "Jordan Lee",
+    "summary": "Project manager and military spouse leader delivering complex schedules for remote cross-functional teams.",
+    "skills": [
+      "Project Management",
+      "Stakeholder Communication",
+      "Scheduling",
+      "Jira",
+      "Confluence",
+      "Budget Tracking"
+    ],
+    "experience": [
+      {
+        "role": "Project Manager",
+        "organization": "Atlas Defense",
+        "bullets": [
+          "Coordinated 5 remote scrum teams supporting DoD modernization projects across 4 time zones."
+        ]
+      },
+      {
+        "role": "Operations Coordinator",
+        "organization": "Blue Horizon Logistics",
+        "bullets": [
+          "Implemented weekly standups and templates that cut onboarding time by 30%."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.A. Business Administration",
+        "school": "University of Washington"
+      }
+    ],
+    "certifications": ["PMP", "ScrumMaster"]
+  },
+  {
+    "name": "Taylor Morgan",
+    "summary": "Elementary teacher specializing in literacy interventions with experience transferring teaching licenses across states.",
+    "skills": [
+      "Curriculum Design",
+      "Classroom Management",
+      "Reading Intervention",
+      "Parent Communication",
+      "Google Classroom",
+      "Social-Emotional Learning"
+    ],
+    "experience": [
+      {
+        "role": "3rd Grade Teacher",
+        "organization": "Riverside Elementary",
+        "bullets": [
+          "Launched guided reading blocks that raised benchmark scores 12% in one semester."
+        ]
+      },
+      {
+        "role": "Substitute Teacher",
+        "organization": "Various Districts",
+        "bullets": [
+          "Maintained continuity across 6 classrooms during PCS season using shared digital lesson plans."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.Ed. Curriculum & Instruction",
+        "school": "University of Kansas"
+      }
+    ],
+    "certifications": ["WA Teaching License", "Reading Endorsement"]
+  },
+  {
+    "name": "CHRISTINE BENNET",
+    "summary": "Instructional leader with 10+ years in K-5 classrooms mentoring new teachers and designing literacy programs.",
+    "skills": [
+      "Instructional Coaching",
+      "Leadership",
+      "Data Analysis",
+      "Professional Development",
+      "Blackboard",
+      "Mentoring"
+    ],
+    "experience": [
+      {
+        "role": "Instructional Coach",
+        "organization": "Seattle Public Schools",
+        "bullets": [
+          "Mentored 12 teachers and launched a peer-coaching cycle that improved observation scores 18%."
+        ]
+      },
+      {
+        "role": "Lead Teacher",
+        "organization": "Greenwood Elementary",
+        "bullets": [
+          "Coordinated grade-level team and introduced SEL routines adopted by the district."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.A. Education Leadership",
+        "school": "University of Washington"
+      }
+    ],
+    "certifications": ["National Board Certified Teacher"]
+  }
+]
